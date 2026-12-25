@@ -1,1 +1,0 @@
-git config --local user.name "atta-azooz" && git config --local user.email "azooatta6361@gmail.com"
