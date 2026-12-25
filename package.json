@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.121.0",
+    "lucide-react": "^1.96.0",
+    "papaparse": "^5.7.2"
+  },
+  "devDependencies": {
+    "@types/papaparse": "^5.5.3"
+  }
+}
